@@ -8,7 +8,7 @@ terraform {
     }
   }
   backend "gcs" {
-    bucket = "gcplearn9-tfstate"
+    bucket = "terraformgcp-486417-bucket"
     prefix = "env/dev"
   }  
 }
